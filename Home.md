@@ -4,19 +4,24 @@
 
 ### Get started
 
-https://github.com/RedgooseDev/rg-Uploader/wiki/1.-Get-started
+https://github.com/RedgooseDev/rg-Uploader/wiki/Get-started
+
+
+### Options
+
+https://github.com/RedgooseDev/rg-Uploader/wiki/Options
 
 
 ### Queue style
 
-https://github.com/RedgooseDev/rg-Uploader/wiki/2.-Queue-style
+https://github.com/RedgooseDev/rg-Uploader/wiki/Queue-style
 
 
 ### Methods
 
-https://github.com/RedgooseDev/rg-Uploader/wiki/3.-Methods
+https://github.com/RedgooseDev/rg-Uploader/wiki/Methods
 
 
 ### Plugins
 
-https://github.com/RedgooseDev/rg-Uploader/wiki/4.-Plugins
+https://github.com/RedgooseDev/rg-Uploader/wiki/Plugins
