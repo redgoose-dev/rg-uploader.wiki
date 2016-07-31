@@ -8,42 +8,42 @@ var uploader = new RGUploader($('#selector'), {});
 옵션의 값은 이제부터 알아보도록 하겠습니다.
 
 
-#### autoUpload
+### autoUpload
 
 `Default: false`
 
 파일을 선택하면 즉시 업로드하는지에 대한 여부를 정합니다.
 
 
-#### $externalFileForm
+### $externalFileForm
 
 `Default: null`
 
 파일을 업로드하는 폼 jquery 설렉터 형식으로 지정합니다. `ex) $('input[type=file]')`
 
 
-#### allowFileTypes
+### allowFileTypes
 
 `Default: ['jpeg', 'png', 'gif']`
 
 업로드 허용하는 파일 확장자를 배열 형식으로 넣습니다.
 
 
-#### limitSize
+### limitSize
 
 `Default: 1000000`
 
 파일 하나당 올릴수 있는 파일의 허용 용량입니다. (단위 : byte)
 
 
-#### limitSizeTotal
+### limitSizeTotal
 
 `Default: 3000000`
 
 큐 전체로 올릴수 있는 파일들의 허용 용량입니다. (단위 : byte)
 
 
-#### uploadScript
+### uploadScript
 
 `Default: null`
 
@@ -53,7 +53,7 @@ var uploader = new RGUploader($('#selector'), {});
 결과값을 json으로 출력하므로 php가 아닌 다른언어로 작성 가능합니다.
 
 
-#### removeScript
+### removeScript
 
 `Default: null`
 
@@ -62,14 +62,14 @@ var uploader = new RGUploader($('#selector'), {});
 `demo/script/remove.php` 경로에 서버에서 파일을 삭제하고 json형식으로 결과값을 출력하는 스크립트가 작성되어 있으니 참고해보시면 됩니다.
 
 
-#### eventPrefixName
+### eventPrefixName
 
 `Default: 'RG-'`
 
 이벤트 이름에 구분을 위하여 사용하는 이름입니다.
 
 
-#### queue
+### queue
 
 ```
 Default: {
@@ -140,7 +140,7 @@ https://design.google.com/icons/ 에서 아이콘을 찾아서 이름을 넣으�
 초기화할때 가져오는 큐 목록을 가져옵니다. `demo/script/data.json` 파일을 불러올 수 있습니다.
 
 
-#### plugin
+### plugin
 
 `Default: []`
 
@@ -148,28 +148,28 @@ https://design.google.com/icons/ 에서 아이콘을 찾아서 이름을 넣으�
 자세한 내용은 https://github.com/RedgooseDev/rg-Uploader/wiki/Plugins 페이지의 내용을 확인하세요.
 
 
-#### uploadProgress
+### uploadProgress
 
 `Default: function(response, file) {}`
 
 큐가 업로딩하고 하는중에 호출되는 함수
 
 
-#### uploadComplete
+### uploadComplete
 
 `Default: function(file) {}`
 
 큐의 업로딩이 끝나면 호출되는 함수
 
 
-#### uploadFail
+### uploadFail
 
 `Default: function(file) {}`
 
 큐가 오류났을때 호출되는 함수
 
 
-#### init
+### init
 
 `Default: function(app) {}`
 
