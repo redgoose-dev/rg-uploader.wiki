@@ -63,4 +63,15 @@
 
 ## Initial component
 
-css, js를 로드하고 업로더 컴포넌트 엘리먼트까지 삽입했으면 컴포넌트를 다음과 같이 초기화를 합니다.
+css, js를 로드하고 업로더 컴포넌트 엘리먼트까지 삽입했으면 컴포넌트를 다음과 같이 초기화를 합니다.  
+
+```
+var uploader = new RGUploader($('#compUploader'), {});
+```
+
+new 키워드로 업로더 인스턴스 객체를 만들며, 초기화를 할때 두개의 파라메터가 필요합니다.  
+첫번째 파라메터는 엘리먼트 선택자를 넣으면 되고, 두번째는 옵션이며 없어도 작동에 지장이 없습니다.
+
+많은 옵션이 있으며 옵션에 대한 설명은 다음 링크를 참고해주세요.
+
+https://github.com/RedgooseDev/rg-Uploader/wiki/Options
