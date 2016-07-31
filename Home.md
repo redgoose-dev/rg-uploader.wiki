@@ -1,23 +1,22 @@
-이 위키는 RG-Uploader를 사용하는 방법과 각 모듈의 메서드에 대해서 알아봅니다.
-
+이 위키는 RG-Uploader를 사용하는 방법과 각 모듈의 메서드에 대해서 알아봅니다.  
 자세한 내용은 각 섹션의 링크를 참고해주세요.
 
 
 ### Get started
 
-[link]
+https://github.com/RedgooseDev/rg-Uploader/wiki/1.-Get-started
 
 
 ### Queue style
 
-[link]
+https://github.com/RedgooseDev/rg-Uploader/wiki/2.-Queue-style
 
 
 ### Methods
 
-[link]
+https://github.com/RedgooseDev/rg-Uploader/wiki/3.-Methods
 
 
 ### Plugins
 
-[link]
+https://github.com/RedgooseDev/rg-Uploader/wiki/4.-Plugins
