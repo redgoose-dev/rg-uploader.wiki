@@ -43,5 +43,4 @@ css는 `src/scss/queue-style.scss`에 `.style-list`, `.style-web`, `.style-album
 
 #### build
 
-scss와 js를 빌드하는것에 대한 자세한 내용은 (링크)를 참고하시면 됩니다.
-
+scss와 js를 빌드하는것에 대한 자세한 내용은 [How to build](https://github.com/RedgooseDev/rg-Uploader/wiki/How-to-build) 페이지를 참고하세요.
