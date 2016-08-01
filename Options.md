@@ -5,6 +5,44 @@ var uploader = new RGUploader($('#selector'), {});
 위와같이 컴포넌트 초기화를 할때 두번째 인자값이 object 타입의 옵션값을 넣을 수 있습니다.  
 일부 작동예제는 데모 페이지를 참고해보시면 됩니다.
 
+기본 옵션의 모습은 다음과 같습니다.
+```
+{
+	autoUpload : false,
+	$externalFileForm : null,
+	allowFileTypes : ['jpeg', 'png', 'gif'],
+	limitSize : 1000000,
+	limitSizeTotal : 3000000,
+	uploadScript : null,
+	removeScript : null,
+	eventPrefixName : 'RG-',
+	queue : {
+		height : 150,
+		limit : 10,
+		style : 'list',
+		buttons : [
+			{
+				name : 'remove queue',
+				iconName : 'close',
+				action : function(app, file) {
+					app.queue.removeQueue(file.id, false, true);
+				}
+			}
+		]
+		,datas : null
+	},
+	plugin : [],
+	// upload progress
+	uploadProgress : function(response, file) {},
+	// upload complete
+	uploadComplete : function(file) {},
+	// upload fail
+	uploadFail : function(file) {},
+	// app init
+	init : function(app) {}
+}
+```
+
 옵션의 값은 이제부터 알아보도록 하겠습니다.
 
 
