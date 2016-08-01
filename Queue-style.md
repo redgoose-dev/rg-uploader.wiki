@@ -1,6 +1,7 @@
 css로 큐 스타일을 변경하거나 확장할 수 있습니다.  
 취향이나 상황에 따라 스타일이 변해야 한다는 점에 대해서 중요하게 생각하고 있어서 option에서 `queue.style` 항목([링크](https://github.com/RedgooseDev/rg-Uploader/wiki/Options#style))에 스타일 이름을 선택할 수 있습니다. 물론 플러그인으로 스타일을 컨트롤 하는것도 가능합니다.([링크]() 참고)
 
+
 ### style
 
 기본적으로 만들어진 스타일을 소개합니다. `list`, `web`, `album` 3가지의 스타일이 있습니다.
@@ -9,13 +10,21 @@ css로 큐 스타일을 변경하거나 확장할 수 있습니다.
 
 ![style list](assets/style-list.jpg)
 
+가장 기본적인 형식의 목록형 스타일입니다.  
+파일이름과 용량, 상태등 표시되며 우측에 컨트롤하는 버튼이 배치됩니다.
+
 #### web
 
 ![style list](assets/style-web.jpg)
 
+list 스타일에서 좌측편에 작은 이미지가 표시됩니다.(이미지 파일일 경우)
+
+
 #### album
 
 ![style list](assets/style-album.jpg)
+
+위에는 이미지(이미지 파일일 경우), 아래는 정보가 표시되는 형태의 스타일입니다.
 
 
 
