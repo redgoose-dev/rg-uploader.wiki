@@ -25,3 +25,8 @@ https://github.com/RedgooseDev/rg-Uploader/wiki/Methods
 ### Plugins
 
 https://github.com/RedgooseDev/rg-Uploader/wiki/Plugins
+
+
+### How to build
+
+https://github.com/RedgooseDev/rg-Uploader/wiki/How-to-build
