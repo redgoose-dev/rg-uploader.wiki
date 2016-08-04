@@ -143,3 +143,52 @@ __filename : Queue.js__
 
 업로드한 파일을 관리하는 모듈입니다.
 
+### {Object} options
+
+`comp.queue.options`
+
+옵션에서의 큐 부분을 저장합니다.
+
+### {Object} items
+
+`comp.queue.items = { ids : [], files : [] }`
+
+큐의 데이터를 저장하는 변수입니다. ids, file 두가지의 배열값이 있으며, `ids`는 큐가 구분이 되는 값이고, `files`는 데이터를 담고 있습니다.
+
+ids값을 검색하여 순서를 알아낸 후 files값을 가져오기 위하여 `ids`와 `files`값을 나누었습니다.
+
+### {String} style
+
+`comp.queue.style`
+
+현재 큐의 스타일의 이름입니다.
+
+### {Object} $queue
+
+`comp.queue.$queue`
+
+큐 목록의 엘리먼트
+
+### {Function} findItem
+
+```
+/**
+ * @Param {int} id
+ * @Return {Object}
+ */
+comp.queue.findItem(id);
+```
+
+`id`값을 이용하여 `item.files`에 원하는 file값을 가져옵니다.
+
+### {Function} changeStyle
+
+```
+/**
+ * @Param {String} styleName
+ */
+comp.queue.changeStyle(styleName);
+```
+
+큐의 스타일을 바꿉니다.
+
