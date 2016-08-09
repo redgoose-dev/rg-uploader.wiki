@@ -7,9 +7,11 @@
 https://github.com/RedgooseDev/rg-Uploader/wiki/Get-started
 
 
+
 ### Options
 
 https://github.com/RedgooseDev/rg-Uploader/wiki/Options
+
 
 
 ### Queue style
@@ -17,14 +19,25 @@ https://github.com/RedgooseDev/rg-Uploader/wiki/Options
 https://github.com/RedgooseDev/rg-Uploader/wiki/Queue-style
 
 
-### Methods
 
-https://github.com/RedgooseDev/rg-Uploader/wiki/Methods
+### Method
+
+https://github.com/RedgooseDev/rg-Uploader/wiki/Method
+
+#### Uploader
+
+https://github.com/RedgooseDev/rg-Uploader/wiki/Method_-_uploader
+
+#### Queue
+
+https://github.com/RedgooseDev/rg-Uploader/wiki/Method_-_queue
+
 
 
 ### Plugins
 
 https://github.com/RedgooseDev/rg-Uploader/wiki/Plugins
+
 
 
 ### How to build
