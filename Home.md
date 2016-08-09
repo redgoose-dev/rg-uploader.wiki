@@ -26,11 +26,11 @@ https://github.com/RedgooseDev/rg-Uploader/wiki/Method
 
 #### Uploader
 
-https://github.com/RedgooseDev/rg-Uploader/wiki/Method_-_uploader
+https://github.com/RedgooseDev/rg-Uploader/wiki/Method__uploader
 
 #### Queue
 
-https://github.com/RedgooseDev/rg-Uploader/wiki/Method_-_queue
+https://github.com/RedgooseDev/rg-Uploader/wiki/Method__queue
 
 
 
