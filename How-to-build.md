@@ -17,7 +17,7 @@ css는 [scss](http://sass-lang.com) 형식으로 작성되어있고, js는 [Comm
 파일들이 각 역할에 맞춰 나누어져 있으며 빌드과정을 통해 하나의 js나 css로 변환할 것입니다.
 
 * src/
-  - js/
+  * js/
     - FileUpload.js
     - KeyboardEvent.js
     - Language.js
