@@ -27,25 +27,16 @@ __filename : Uploader.js__
 중복 업로드를 막기위해 검사하는 용도로 만들어졌습니다.
 
 
-### {Function} play
+### {Function} start
 
 ```
 /**
- * @Param {Object} $el 파일첨부 폼
  * @Param {Array} files 업로드할 File 형식의 데이터
  */
-comp.uploader.play($el, files);
+comp.uploader.start(files);
 ```
 
-파일을 업로드 메서드입니다.
-업로드 데이터는 `$el`과 `files`에서 가져오지만 둘중에 하나만 업로드합니다.
-
-
-### {Function} upload
-
-`comp.uploader.upload();`
-
-`readyItems` 값에있는 파일 데이터를 업로드를 합니다.
+`readyItems` 값에있는 파일 데이터를 업로드를 시작합니다. `files` 파라메터가 있으면 대기열에 추가합니다.
 
 
 ### {Function} addUploadElements
