@@ -100,6 +100,15 @@ var uploader = new RGUploader($('#selector'), {});
 `demo/script/remove.php` 경로에 서버에서 파일을 삭제하고 json형식으로 결과값을 출력하는 스크립트가 작성되어 있으니 참고해보시면 됩니다.
 
 
+### sendParameters
+
+`Default: {}`
+
+업로드시 서버로 요청할때 file과 같이 원하는 파라메터를 보낼 수 있습니다. 다음과 같은 형식으로 넘길 파라메터를 작성하면 됩니다.
+
+`sendParameters : { foo : 'bar', red : 'apple' }`
+
+
 ### eventPrefixName
 
 `Default: 'RG-'`
@@ -184,6 +193,47 @@ https://design.google.com/icons/ 에서 아이콘을 찾아서 이름을 넣으�
 
 초기화할때 실행할 플러그인 목록  
 자세한 내용은 https://github.com/RedgooseDev/rg-Uploader/wiki/Plugins 페이지의 내용을 확인하세요.
+
+
+### uploadDataFilter
+
+```
+Default : function(res) {
+	return res;
+}
+```
+
+업로드할때 서버로 요청하고 결과값을 받을때 그 결과값을 가공할 필요가 있습니다.  
+결과값을 이 옵션 메서드를 거치기 때문에 결과값을 가공하는데 사용할 수 있습니다. 컴포넌트에 사용되는 값의 형식은 다음과 같습니다.
+
+```
+{
+	state : '(success|error)',
+	response : {
+		src : './upload/filename.jpg',
+		name : 'filename.jpg'
+	}
+}
+```
+
+
+### removeDataFilter
+
+```
+Default : function(res) {
+	return res;
+}
+```
+
+파일을 삭제할때 서버로 요청하고 결과값을 받을때 그 결과값을 가공할 필요가 있습니다.  
+결과값을 이 옵션 메서드를 거치기 때문에 결과값을 가공하는데 사용할 수 있습니다. 컴포넌트에 사용되는 값의 형식은 다음과 같습니다. 
+
+```
+{
+	state : '(success|error)',
+	response : {}
+}
+```
 
 
 ### uploadProgress
