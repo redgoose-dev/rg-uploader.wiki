@@ -15,7 +15,9 @@ var uploader = new RGUploader($('#selector'), {});
 	limitSizeTotal : 3000000,
 	uploadScript : null,
 	removeScript : null,
+	uploadParams : {},
 	eventPrefixName : 'RG-',
+	srcPrefixName : '',
 	queue : {
 		height : 150,
 		limit : 10,
@@ -32,6 +34,10 @@ var uploader = new RGUploader($('#selector'), {});
 		,datas : null
 	},
 	plugin : [],
+	// upload data filtering
+	uploadDataFilter : function(res) {},
+	// remove data filtering
+	removeDataFilter : function(res) {},
 	// upload progress
 	uploadProgress : function(response, file) {},
 	// upload complete
@@ -100,13 +106,13 @@ var uploader = new RGUploader($('#selector'), {});
 `demo/script/remove.php` 경로에 서버에서 파일을 삭제하고 json형식으로 결과값을 출력하는 스크립트가 작성되어 있으니 참고해보시면 됩니다.
 
 
-### sendParameters
+### uploadParams
 
 `Default: {}`
 
 업로드시 서버로 요청할때 file과 같이 원하는 파라메터를 보낼 수 있습니다. 다음과 같은 형식으로 넘길 파라메터를 작성하면 됩니다.
 
-`sendParameters : { foo : 'bar', red : 'apple' }`
+`uploadParams : { foo : 'bar', red : 'apple' }`
 
 
 ### eventPrefixName
@@ -114,6 +120,13 @@ var uploader = new RGUploader($('#selector'), {});
 `Default: 'RG-'`
 
 이벤트 이름에 구분을 위하여 사용하는 이름입니다.
+
+
+### srcPrefixName
+
+`Default: ''`
+
+첨부파일 경로의 프리픽스입니다. 파일 경로를 붙일때 사용할 수 있습니다.
 
 
 ### queue
@@ -215,6 +228,17 @@ Default : function(res) {
 	}
 }
 ```
+
+
+### removeParamsFilter
+
+```
+Default : function(res) {
+	return res;
+}
+```
+파일을 삭제할때 서버에 호출할때 추가적인 파라메터가 필요할때가 있습니다.  
+서버 스크립트에 따라 요구하는 파라메터의 형식이 다양하기 때문에 파라메터를 보정할 필요가 있습니다. 그 과정을 거칠때 사용하는 옵션 메서드입니다.
 
 
 ### removeDataFilter
