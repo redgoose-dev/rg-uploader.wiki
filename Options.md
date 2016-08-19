@@ -26,6 +26,7 @@ var uploader = new RGUploader($('#selector'), {});
 			{
 				name : 'remove queue',
 				iconName : 'close',
+				className : 'btn-remove-queue',
 				action : function(app, file) {
 					app.queue.removeQueue(file.id, false, true);
 				}
@@ -177,6 +178,7 @@ Default: [
 	{
 		name : 'remove queue',
 		iconName : 'close',
+		className : 'btn-remove-queue',
 		action : function(app, file) {
 			app.queue.removeQueue(file.id, false, true);
 		}
@@ -187,6 +189,8 @@ Default: [
 * __name__ : 버튼 이름
 * __iconName__ : 아이콘 웹폰트의 이름입니다.  
 https://design.google.com/icons/ 에서 아이콘을 찾아서 이름을 넣으면 됩니다.
+* __className__ : 버튼 css 클래스 값입니다.  
+버튼을 구분짓거나 상태를 달리하기 위하여 버튼의 클래스 이름을 지정할 수 있습니다.
 * __show__ : function(파일 큐)  
 버튼을 보일지 안보일지에 대한 여부를 정합니다. 예를들어 어떤 파일인지 확인하여 이미지라면 보이고, 이미지가 아니라면 안보이게 할 수 있습니다. `return true/false`로 출력여부를 정합니다.  
 `show : function(file) { return (file.type.split('/')[0] == 'image'); }`
