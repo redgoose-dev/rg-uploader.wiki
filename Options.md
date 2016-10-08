@@ -37,15 +37,19 @@ var uploader = new RGUploader($('#selector'), {});
 	plugin : [],
 	// upload data filtering
 	uploadDataFilter : function(res) {},
+	// remove parameters filter
+	removeParamsFilter : function(res) {},
 	// remove data filtering
 	removeDataFilter : function(res) {},
-	// upload progress
+	// progress upload
 	uploadProgress : function(response, file) {},
-	// upload complete
+	// complete upload
 	uploadComplete : function(file) {},
-	// upload fail
+	// all complete upload
+	uploadCompleteAll : function(app) {},
+	// fail upload
 	uploadFail : function(file) {},
-	// app init
+	// init app
 	init : function(app) {}
 }
 ```
@@ -275,7 +279,14 @@ Default : function(res) {
 
 `Default: function(file) {}`
 
-큐의 업로딩이 끝나면 호출되는 함수
+큐의 업로드가 끝나면 호출되는 함수
+
+
+### uploadCompleteAll
+
+`Default: function(app) {}`
+
+모든큐의 업로드가 끝나면 호출되는 함수
 
 
 ### uploadFail
