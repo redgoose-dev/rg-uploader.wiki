@@ -114,6 +114,8 @@ comp.eventReceiver(eventName, value);
   큐가 업로드중이고 상태가 변할때 호출합니다.(업로드 진행률 갱신때 사용됩니다.)
 * `queue.uploadComplete`  
   업로드가 완료되었을때 호출합니다.
+* `queue.uploadCompleteAll`  
+  모든큐의 업로드가 완료되었을때 호출합니다.
 * `queue.removeQueue`  
   큐가 삭제되었을때 호출합니다.
 
