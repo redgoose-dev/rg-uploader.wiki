@@ -15,7 +15,6 @@ var uploader = new RGUploader($('#selector'), {});
 	limitSizeTotal : 3000000,
 	uploadScript : null,
 	removeScript : null,
-	uploadParams : {},
 	eventPrefixName : 'RG-',
 	srcPrefixName : '',
 	queue : {
