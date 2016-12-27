@@ -85,6 +85,19 @@ comp.queue.delete(ids);
 큐를 삭제합니다. 배열로된 id값을 파라메터로 사용됩니다.
 
 
+### {Function} selectQueue
+
+```
+/**
+ * select queue
+ *
+ * @Param {number} id
+ */
+comp.queue.selectQueue(id);
+```
+
+큐를 선택합니다. `id`값이 없으면 전부 선택되거나 해제됩니다.
+
 
 ### {Function} selectQueueElement
 
