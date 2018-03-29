@@ -7,7 +7,7 @@
 우선 시작하기전에 컴포넌트 인스턴스 객체를 만듭니다. 인스턴스 객체의 이름은 `comp`로 정하겠습니다.
 
 ```
-var comp = new RGUploader($(element));
+var comp = new RGUploader(element);
 ```
 
 
@@ -65,7 +65,7 @@ Language 모듈로 접근할 수 있습니다.
 
 `comp.$container`
 
-컴포넌트의 컨테이너가 되는 엘리먼트입니다.
+컴포넌트의 컨테이너가 되는 jquery 엘리먼트입니다.
 
 
 ### {Function} eventReceiver
