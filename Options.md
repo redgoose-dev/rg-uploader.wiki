@@ -1,5 +1,5 @@
 ```
-var uploader = new RGUploader($('#selector'), {});
+var uploader = new RGUploader(document.getElementById('selector'), {});
 ```
 
 위와같이 컴포넌트 초기화를 할때 두번째 인자값이 object 타입의 옵션값을 넣을 수 있습니다.  
@@ -9,7 +9,7 @@ var uploader = new RGUploader($('#selector'), {});
 ```
 {
 	autoUpload : false,
-	$externalFileForm : null,
+	externalFileForm : null,
 	allowFileTypes : ['jpeg', 'png', 'gif'],
 	limitSize : 1000000,
 	limitSizeTotal : 3000000,
@@ -65,11 +65,11 @@ var uploader = new RGUploader($('#selector'), {});
 파일을 선택하면 즉시 업로드하는지에 대한 여부를 정합니다.
 
 
-### $externalFileForm
+### externalFileForm
 
 `Default: null`
 
-파일을 업로드하는 폼 jquery 설렉터 형식으로 지정합니다. `ex) $('input[type=file]')`
+파일을 업로드하는 폼 설렉터 형식으로 지정합니다. `ex) document.querySelector('input[type=file]')`
 
 
 ### allowFileTypes
