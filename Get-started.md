@@ -8,19 +8,18 @@
 &lt;head/> 엘리먼트에 다음과 같이 rg-loader css를 불러옵니다.
 
 ```
-<link rel="stylesheet" href="dist/css/rg-uploader.min.css">
+<link rel="stylesheet" href="dist/rg-uploader.css">
 ```
-
 
 &lt;body/> 하단에 js파일들을 불러옵니다.
 
 ```
-<script src="vendor/jquery/jquery-3.1.0.min.js"></script>
-<script src="dist/js/rg-uploader.pkgd.js"></script>
+<script src="jquery-3.3.1.min.js"></script>
+<script src="dist/rg-uploader.js"></script>
 ```
 
 
-## add component element
+## Set element
 
 업로더 컴포넌트를 넣을 자리에 다음과 같은 기본 엘리먼트를 넣습니다.  
 *컴포넌트를 작동시킬 고유이름은 `id=compUploader`로 정했습니다.*
@@ -29,7 +28,7 @@
 <article class="rg-uploader" id="compUploader">
 	<header>
 		<h1>File upload</h1>
-		<p>아래 업로드 버튼을 눌러서 파일을 추가합니다.</p>
+		<p>Click the upload button to upload the file.</p>
 	</header>
 	<div class="body" data-comp="queue">
 		<div class="col queue" data-element="queue"><ul></ul></div>
@@ -37,7 +36,7 @@
 	<footer>
 		<nav>
 			<label class="add-file">
-				<input type="file" data-element="addfiles" multiple>
+				<input type="file" data-element="addFiles" multiple>
 				<i class="material-icons">add_circle_outline</i>
 				<span>Add files</span>
 			</label>
@@ -55,7 +54,9 @@
 ```
 <article class="rg-uploader" id="compUploader">
 	<div class="body" data-comp="queue">
-		<div class="col queue" data-element="queue"><ul></ul></div>
+		<div class="col queue" data-element="queue">
+			<ul></ul>
+		</div>
 	</div>
 </article>
 ```
@@ -66,11 +67,38 @@
 css, js를 로드하고 업로더 컴포넌트 엘리먼트까지 삽입했으면 컴포넌트를 다음과 같이 초기화를 합니다.  
 
 ```
-var uploader = new RGUploader($('#compUploader'), {});
+var uploader = new RG_Uploader(document.getElementById('compUploader'), {});
 ```
 
 new 키워드로 업로더 인스턴스 객체를 만들며, 초기화를 할때 두개의 파라메터가 필요합니다.  
-첫번째 파라메터는 엘리먼트 선택자를 넣으면 되고, 두번째는 옵션이며 없어도 작동에 지장이 없습니다.
+첫번째 파라메터는 엘리먼트가 필요하고, 두번째는 `Object` 형식의 옵션이 들어갑니다.
+
+----
+
+## Using in a modular environment
+
+모듈 형식으로 불러오려면 다음과 같이 설치할 수 있습니다.
+
+```
+# npm
+npm install --save rg-uploader
+
+# yarn
+yarn add rg-uploader
+```
+
+다음과 같이 컴포넌트를 불러와서 사용할 수 있습니다.
+
+```
+import RG_Uploader from 'rg-uploader';
+import 'rg-uploader/dist/rg-uploader.css';
+
+const rgUploader = new RG_Uploader(document.getElementById('example'), {});
+```
+
+개발용으로 만든 [development.js](https://github.com/RedgooseDev/rg-uploader/blob/master/src/development.js) 소스를 참고하세요.
+
+----
 
 많은 옵션이 있으며 옵션에 대한 설명은 다음 링크를 참고해주세요.
 
